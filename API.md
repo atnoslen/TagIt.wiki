@@ -135,10 +135,10 @@ Search for documents with a type of `documentTypeToken`.  Search is case insensi
 
 Take the union or intersection of two filter tokens
 
-| Token                | Operation    | Logical |
-|:---------------------|:-------------|:--------|
-| `&&`, `<whitespace>` | Intersection | AND     |
-| `||`                 | Union        | OR      |
+| Token                  | Operation    | Logical |
+|:-----------------------|:-------------|:--------|
+| `&&`, `<whitespace>`   | Intersection | AND     |
+| `\|\|`                 | Union        | OR      |
 
 **Examples**
 
