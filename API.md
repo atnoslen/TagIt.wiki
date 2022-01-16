@@ -31,8 +31,6 @@ An array of results.
 
 ## Search String
 
----
-
 The search string is composed of multiple tokenized search items separated by merge tokens.  Unquoted white space defaults to `&&` merge.
 
 A string is composed of `Filter Token`s and `Merge Token`s in alternating terms.  Filter results on the left, filter results on the right, then find their intersection or union.
@@ -131,8 +129,6 @@ Search for documents with a type of `documentTypeToken`.  Search is case insensi
 
 ## Merge Tokens
 
----
-
 Take the union or intersection of two filter tokens
 
 | Token                  | Operation    | Logical |
@@ -150,8 +146,6 @@ Take the union or intersection of two filter tokens
 | `fire \|\| air`             | List of documents with either `fire` or `air` tags             |
 
 ## Groups
-
----
 
 Groups complete their evaluation before merging with another token or group.  Can be nested.
 
