@@ -1,5 +1,15 @@
 Start here to learn the basics.
 
+# Contents
+
+- [Contents](#contents)
+- [Start searching for names](#start-searching-for-names)
+  - [But what if I want to find just the World Map?](#but-what-if-i-want-to-find-just-the-world-map)
+- [Add a tag](#add-a-tag)
+  - [Add multiple tags](#add-multiple-tags)
+  - [Remove a tag](#remove-a-tag)
+  - [Numerical tags](#numerical-tags)
+
 # Start searching for names
 
 Before you even add tags, you can start searching for documents by name.
