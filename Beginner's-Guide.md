@@ -1,16 +1,13 @@
 Start here to learn the basics.
 
-# Contents
-
-- [Contents](#contents)
-- [Start searching for names](#start-searching-for-names)
-  - [But what if I want to find just the World Map?](#but-what-if-i-want-to-find-just-the-world-map)
+- [Search for document names](#search-for-document-names)
+  - [Quoting multiple words](#quoting-multiple-words)
 - [Add a tag](#add-a-tag)
   - [Add multiple tags](#add-multiple-tags)
   - [Remove a tag](#remove-a-tag)
   - [Numerical tags](#numerical-tags)
 
-# Start searching for names
+# Search for document names
 
 Before you even add tags, you can start searching for documents by name.
 
@@ -19,9 +16,9 @@ Before you even add tags, you can start searching for documents by name.
 
    ![Search by name](images/tagit-tutorial-name-search.gif)
 
-## But what if I want to find just the World Map?
+## Quoting multiple words
 
-Quote it.
+But what if I want to find just the World Map?  Quote it.
 
 1) Search for `name:"world map"`.
 
