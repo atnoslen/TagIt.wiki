@@ -1,5 +1,3 @@
-Welcome to all your search needs!
+Welcome to all your [Foundry VTT](https://foundryvtt.com/) search needs!
 
-Wiki coming soon!  Including all the fun parts of searching and the API.
-
-
+Go to our beginners guide or use the sidebar to see the more advanced features.
