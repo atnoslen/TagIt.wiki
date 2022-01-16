@@ -31,13 +31,19 @@ An array of results.
 
 ## Search String
 
+---
+
 The search string is composed of multiple tokenized search items separated by merge tokens.  Unquoted white space defaults to `&&` merge.
 
 A string is composed of `Filter Token`s and `Merge Token`s in alternating terms.  Filter results on the left, filter results on the right, then find their intersection or union.
 
 ## Filter Tokens
 
+Filter tokens perform searches within foundry, filtering the results to the desired output.
+
 ### Tag Token
+
+---
 
 - `tagToken`
 - `"tagToken with whitespace"`
@@ -57,6 +63,8 @@ Search for documents with that contains `tagToken`.
 
 ### Tag Token with value
 
+---
+
 - `tagToken[operator]value`
 
 Search for documents with `tagToken` and a `value` that evaluates to try by `operator`.
@@ -71,13 +79,16 @@ Search for documents with `tagToken` and a `value` that evaluates to try by `ope
 
 **Examples**
 
-| Example     | Results                                                                                |
-|:------------|:---------------------------------------------------------------------------------------|
-| `level:1`   | List of documents with `tagToken` of `level` and a value equal to `1`                  |
-| `level>=13` | List of documents with `tagToken` of `level` and a value greater than or equal to `13` |
-| `spell<9`   | List of documents with `tagToken` of `spell` and a value less than `9`                 |
+| Example            | Results                                                                                |
+|:-------------------|:---------------------------------------------------------------------------------------|
+| `level:1`          | List of documents with `tagToken` of `level` and a value equal to `1`                  |
+| `level>=13`        | List of documents with `tagToken` of `level` and a value greater than or equal to `13` |
+| `spell<9`          | List of documents with `tagToken` of `spell` and a value less than `9`                 |
+| `"age of ashes":5` | List of documents with `tagToken` of `age of ashes` and a value equal to `5`           |
 
 ### Name Token
+
+---
 
 - `(name|n):nameToken`
 - `(name|n):"nameToken with whitespace"`
@@ -94,6 +105,8 @@ Search for documents that contains name `nameToken`.  Search is case insensitive
 | `n:"army of darkness"`    | List of documents that has `army of darkness` in the name |
 
 ### Type Token
+
+---
 
 - `(document-type|type|t):documentTypeToken`
 - `(document-type|type|t):documentTypeToken`
@@ -118,6 +131,8 @@ Search for documents with a type of `documentTypeToken`.  Search is case insensi
 
 ## Merge Tokens
 
+---
+
 Take the union or intersection of two filter tokens
 
 | Token                | Operation    | Logical |
@@ -132,9 +147,11 @@ Take the union or intersection of two filter tokens
 | `fire && elemental`       | List of documents with both `fire` and `elemental` tags        |
 | `fire elemental`          | List of documents with both `fire` and `elemental` tags        |
 | `fire "army of darkness"` | List of documents with both `fire` and `army of darkness` tags |
-| `fire || air`             | List of documents with either `fire` or `air` tags             |
+| `fire \|\| air`             | List of documents with either `fire` or `air` tags             |
 
 ## Groups
+
+---
 
 Groups complete their evaluation before merging with another token or group.  Can be nested.
 
