@@ -107,7 +107,6 @@ Search for documents that contains name `nameToken`.  Search is case insensitive
 ---
 
 - `(document-type|type|t):documentTypeToken`
-- `(document-type|type|t):documentTypeToken`
 
 Search for documents with a type of `documentTypeToken`.  Search is case insensitive.
 
